@@ -1,0 +1,93 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+}
+
+body {
+  background: #f5f5f5;
+  padding: 40px;
+}
+
+.producthdr {
+  margin-bottom: 20px;
+  font-size: 35px;
+}
+
+.filterBtn, 
+.sortBtn {
+  margin-bottom: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+button {
+  padding: 12px 20px;
+  border: none;
+  background: #222;
+  color: white;
+  cursor: pointer;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: 0.6s;
+}
+
+.filterBtn > button:hover {
+  background: tomato;
+}
+
+.sortBtn > button:hover {
+  background-color: darkturquoise;
+  color: black;
+}
+
+#output {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+.card h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  height: 50px;
+}
+
+.category {
+  color: gray;
+  margin-bottom: 10px;
+  text-transform: capitalize;
+}
+
+.price {
+  font-size: 22px;
+  color: green;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.rating {
+  color: orange;
+  font-weight: bold;
+}
